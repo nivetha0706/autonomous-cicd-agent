@@ -57,8 +57,10 @@ The agent simulates intelligent decision-making, choosing the best fix strategy 
 
 ## 👥 Team
 **Elite Thinkers**  
-Leader: **Nivetha**  
-Developers: **Gayathrie**
+Leader: **Nivetha V**  
+Developers: **kayathri R
+              yuvarani M V
+              Navien Akkash R V**
 
 ---
 *Built with ❤️ for the Hackathon.*
