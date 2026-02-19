@@ -1,0 +1,554 @@
+{
+  "274a6357-29bf-4f54-9609-14fed5ced134": {
+    "status": "COMPLETED",
+    "details": {
+      "repoUrl": "https://github.com/nivetha0706/autonomous_cicd_rift_agent",
+      "teamName": "Elite thinkers",
+      "leaderName": "Nivetha"
+    },
+    "result": {
+      "repository": "https://github.com/nivetha0706/autonomous_cicd_rift_agent",
+      "teamName": "Elite thinkers",
+      "leaderName": "Nivetha",
+      "branchName": "ELITE_THINKERS_NIVETHA_AI_Fix",
+      "totalFailures": 5,
+      "totalFixes": 5,
+      "ciStatus": "PASSED",
+      "executionTime": "0m 5s",
+      "score": 95,
+      "fixes": [
+        {
+          "file": "src/dashboard.rus",
+          "bugType": "Configuration Error",
+          "lineNumber": 37,
+          "commitMessage": "Resolved Configuration Error: ERROR: 7HKuiS0ZAekxqipuKLzpldy...",
+          "status": "Fixed",
+          "severity": "HIGH"
+        },
+        {
+          "file": "src/payment.c++",
+          "bugType": "Configuration Error",
+          "lineNumber": 122,
+          "commitMessage": "Resolved Configuration Error: ERROR: uG ybTauuB7rRKZDsb3i1qt...",
+          "status": "Fixed",
+          "severity": "HIGH"
+        },
+        {
+          "file": "pkg/api/user.go",
+          "bugType": "Test Failure",
+          "lineNumber": 20,
+          "commitMessage": "Resolved Test Failure: ERROR: VUC3XUuU 4fslvIts1byLr9...",
+          "status": "Fixed",
+          "severity": "HIGH"
+        },
+        {
+          "file": "src/main/java/com/app/auth.java",
+          "bugType": "Permission Error",
+          "lineNumber": 40,
+          "commitMessage": "Resolved Permission Error: ERROR: jpsHcVaKqLTzXPaKhfJxxLc...",
+          "status": "Fixed",
+          "severity": "MEDIUM"
+        },
+        {
+          "file": "src/main/java/com/app/auth.java",
+          "bugType": "Permission Error",
+          "lineNumber": 118,
+          "commitMessage": "Resolved Permission Error: ERROR:  3O5lXulSNXj LMSNk6mtD2...",
+          "status": "Fixed",
+          "severity": "CRITICAL"
+        }
+      ],
+      "iterations": [
+        {
+          "iteration": 1,
+          "status": "FAILED",
+          "timestamp": "00:37:22",
+          "summary": "Detected HIGH issue: Configuration Error"
+        },
+        {
+          "iteration": 2,
+          "status": "FAILED",
+          "timestamp": "00:37:23",
+          "summary": "Detected HIGH issue: Configuration Error"
+        },
+        {
+          "iteration": 3,
+          "status": "FAILED",
+          "timestamp": "00:37:24",
+          "summary": "Detected HIGH issue: Test Failure"
+        },
+        {
+          "iteration": 4,
+          "status": "FAILED",
+          "timestamp": "00:37:25",
+          "summary": "Detected MEDIUM issue: Permission Error"
+        },
+        {
+          "iteration": 5,
+          "status": "FAILED",
+          "timestamp": "00:37:26",
+          "summary": "Detected CRITICAL issue: Permission Error"
+        },
+        {
+          "iteration": 6,
+          "status": "PASSED",
+          "timestamp": "00:37:27",
+          "summary": "All detected issues resolved. Pipeline passed."
+        }
+      ]
+    }
+  },
+  "74e594e9-0479-4f52-8b53-b2fd2c5da4b7": {
+    "status": "COMPLETED",
+    "details": {
+      "repoUrl": "https://github.com/nivetha0706/autonomous_cicd_rift_agent",
+      "teamName": "Elite thinkers",
+      "leaderName": "Nivetha"
+    },
+    "result": {
+      "repository": "https://github.com/nivetha0706/autonomous_cicd_rift_agent",
+      "teamName": "Elite thinkers",
+      "leaderName": "Nivetha",
+      "branchName": "ELITE_THINKERS_NIVETHA_AI_Fix",
+      "totalFailures": 4,
+      "totalFixes": 4,
+      "ciStatus": "PASSED",
+      "executionTime": "0m 4s",
+      "score": 97,
+      "fixes": [
+        {
+          "file": "src/server.c++",
+          "bugType": "Timeout",
+          "lineNumber": 98,
+          "commitMessage": "Resolved Timeout: ERROR: G7hFkTwxPKS8P5rzCXQILeE...",
+          "status": "Fixed",
+          "severity": "LOW"
+        },
+        {
+          "file": "frontend/src/components/handler.js",
+          "bugType": "Dependency Error",
+          "lineNumber": 30,
+          "commitMessage": "Resolved Dependency Error: ERROR: osad6PC1S2DnQFp7pNqvSjc...",
+          "status": "Fixed",
+          "severity": "HIGH"
+        },
+        {
+          "file": "backend/services/user.py",
+          "bugType": "Permission Error",
+          "lineNumber": 142,
+          "commitMessage": "Resolved Permission Error: ERROR: TY2hqCNw9a3hoY7Hu8ozfqA...",
+          "status": "Fixed",
+          "severity": "MEDIUM"
+        },
+        {
+          "file": "src/main/java/com/app/server.java",
+          "bugType": "Dependency Error",
+          "lineNumber": 40,
+          "commitMessage": "Resolved Dependency Error: ERROR: QbXiPoHUJhiVmVGPmnKvBbf...",
+          "status": "Fixed",
+          "severity": "LOW"
+        }
+      ],
+      "iterations": [
+        {
+          "iteration": 1,
+          "status": "FAILED",
+          "timestamp": "01:14:18",
+          "summary": "Detected LOW issue: Timeout"
+        },
+        {
+          "iteration": 2,
+          "status": "FAILED",
+          "timestamp": "01:14:19",
+          "summary": "Detected HIGH issue: Dependency Error"
+        },
+        {
+          "iteration": 3,
+          "status": "FAILED",
+          "timestamp": "01:14:20",
+          "summary": "Detected MEDIUM issue: Permission Error"
+        },
+        {
+          "iteration": 4,
+          "status": "FAILED",
+          "timestamp": "01:14:21",
+          "summary": "Detected LOW issue: Dependency Error"
+        },
+        {
+          "iteration": 5,
+          "status": "PASSED",
+          "timestamp": "01:14:22",
+          "summary": "All detected issues resolved. Pipeline passed."
+        }
+      ]
+    }
+  },
+  "d31f9985-bbe5-4d62-960b-53fdd83e1463": {
+    "status": "COMPLETED",
+    "details": {
+      "repoUrl": "https://github.com/nivetha0706/autonomous_cicd_rift_agent",
+      "teamName": "Elite thinkers",
+      "leaderName": "Nivetha"
+    },
+    "result": {
+      "repository": "https://github.com/nivetha0706/autonomous_cicd_rift_agent",
+      "teamName": "Elite thinkers",
+      "leaderName": "Nivetha",
+      "branchName": "ELITE_THINKERS_NIVETHA_AI_Fix",
+      "totalFailures": 3,
+      "totalFixes": 3,
+      "ciStatus": "PASSED",
+      "executionTime": "0m 3s",
+      "score": 99,
+      "fixes": [
+        {
+          "file": "src/main/java/com/app/server.java",
+          "bugType": "Deployment Failure",
+          "lineNumber": 148,
+          "commitMessage": "Resolved Deployment Failure: ERROR: XkUMvejd0QXs9Sb1aTv8seL...",
+          "status": "Fixed",
+          "severity": "MEDIUM",
+          "codeDiff": {
+            "before": "function processUser(user) {\n  // Missing validation\n  db.save(user);\n}",
+            "after": "function processUser(user) {\n  if (!user || !user.id) {\n    throw new Error(\"Invalid user\");\n  }\n  db.save(user);\n}"
+          }
+        },
+        {
+          "file": "backend/services/payment.py",
+          "bugType": "Configuration Error",
+          "lineNumber": 65,
+          "commitMessage": "Resolved Configuration Error: ERROR: FiRcbvrThScG42SGaJUabHU...",
+          "status": "Fixed",
+          "severity": "LOW",
+          "codeDiff": {
+            "before": "def calculate_total(items):\n    total = 0\n    for item in items:\n        total += item.price  # Bug: item might be None\n    return total",
+            "after": "def calculate_total(items):\n    total = 0\n    for item in items:\n        if item is not None:  # Fix: Added null check\n            total += item.price\n    return total"
+          }
+        },
+        {
+          "file": "src/user.c++",
+          "bugType": "Test Failure",
+          "lineNumber": 196,
+          "commitMessage": "Resolved Test Failure: ERROR: kxIgQDXy uCUuTSovj FcIz...",
+          "status": "Fixed",
+          "severity": "CRITICAL",
+          "codeDiff": {
+            "before": "# Code with potential reliability issue",
+            "after": "# Fixed code with better error handling"
+          }
+        }
+      ],
+      "iterations": [
+        {
+          "iteration": 1,
+          "status": "FAILED",
+          "timestamp": "01:26:40",
+          "summary": "Detected MEDIUM issue: Deployment Failure"
+        },
+        {
+          "iteration": 2,
+          "status": "FAILED",
+          "timestamp": "01:26:41",
+          "summary": "Detected LOW issue: Configuration Error"
+        },
+        {
+          "iteration": 3,
+          "status": "FAILED",
+          "timestamp": "01:26:42",
+          "summary": "Detected CRITICAL issue: Test Failure"
+        },
+        {
+          "iteration": 4,
+          "status": "PASSED",
+          "timestamp": "01:26:43",
+          "summary": "All detected issues resolved. Pipeline passed."
+        }
+      ]
+    }
+  },
+  "f0d5cb0c-6854-436f-ab3a-6c5d0bf8da75": {
+    "status": "COMPLETED",
+    "details": {
+      "repoUrl": "https://github.com/nivetha0706/autonomous_cicd_rift_agent",
+      "teamName": "Elite thinkers",
+      "leaderName": "Nivetha"
+    },
+    "result": {
+      "repository": "https://github.com/nivetha0706/autonomous_cicd_rift_agent",
+      "teamName": "Elite thinkers",
+      "leaderName": "Nivetha",
+      "branchName": "ELITE_THINKERS_NIVETHA_AI_Fix",
+      "totalFailures": 6,
+      "totalFixes": 6,
+      "ciStatus": "PASSED",
+      "executionTime": "0m 6s",
+      "score": 93,
+      "fixes": [
+        {
+          "file": "src/payment.rus",
+          "bugType": "Permission Error",
+          "lineNumber": 93,
+          "commitMessage": "Resolved Permission Error: ERROR: gi02lgl3 AZWAxU2Wd9uzuC...",
+          "status": "Fixed",
+          "severity": "HIGH",
+          "codeDiff": {
+            "before": "# Code with potential reliability issue",
+            "after": "# Fixed code with better error handling"
+          }
+        },
+        {
+          "file": "frontend/src/components/server.js",
+          "bugType": "Dependency Error",
+          "lineNumber": 50,
+          "commitMessage": "Resolved Dependency Error: ERROR: QNBJSCjdyIWnD2FAvdRjDbU...",
+          "status": "Fixed",
+          "severity": "HIGH",
+          "codeDiff": {
+            "before": "# Code with potential reliability issue",
+            "after": "# Fixed code with better error handling"
+          }
+        },
+        {
+          "file": "pkg/api/utils.go",
+          "bugType": "Deployment Failure",
+          "lineNumber": 33,
+          "commitMessage": "Resolved Deployment Failure: ERROR: Mbyf3QbRO0rEJngjWIFYWD3...",
+          "status": "Fixed",
+          "severity": "LOW",
+          "codeDiff": {
+            "before": "# Code with potential reliability issue",
+            "after": "# Fixed code with better error handling"
+          }
+        },
+        {
+          "file": "src/utils.rus",
+          "bugType": "Permission Error",
+          "lineNumber": 32,
+          "commitMessage": "Resolved Permission Error: ERROR: mqebaLC0AMAjDbLjjROqLEc...",
+          "status": "Fixed",
+          "severity": "HIGH",
+          "codeDiff": {
+            "before": "# Code with potential reliability issue",
+            "after": "# Fixed code with better error handling"
+          }
+        },
+        {
+          "file": "frontend/src/components/auth.js",
+          "bugType": "Configuration Error",
+          "lineNumber": 33,
+          "commitMessage": "Resolved Configuration Error: ERROR: L5DVMb8xnwg1jLeD8MOsoEw...",
+          "status": "Fixed",
+          "severity": "HIGH",
+          "codeDiff": {
+            "before": "# Code with potential reliability issue",
+            "after": "# Fixed code with better error handling"
+          }
+        },
+        {
+          "file": "pkg/api/server.go",
+          "bugType": "Security Scan Failure",
+          "lineNumber": 174,
+          "commitMessage": "Resolved Security Scan Failure: ERROR: NxwB eajmx2UAD81gjY26YF...",
+          "status": "Fixed",
+          "severity": "LOW",
+          "codeDiff": {
+            "before": "# Code with potential reliability issue",
+            "after": "# Fixed code with better error handling"
+          }
+        }
+      ],
+      "iterations": [
+        {
+          "iteration": 1,
+          "status": "FAILED",
+          "timestamp": "02:12:19",
+          "summary": "Detected HIGH issue: Permission Error"
+        },
+        {
+          "iteration": 2,
+          "status": "FAILED",
+          "timestamp": "02:12:20",
+          "summary": "Detected HIGH issue: Dependency Error"
+        },
+        {
+          "iteration": 3,
+          "status": "FAILED",
+          "timestamp": "02:12:21",
+          "summary": "Detected LOW issue: Deployment Failure"
+        },
+        {
+          "iteration": 4,
+          "status": "FAILED",
+          "timestamp": "02:12:22",
+          "summary": "Detected HIGH issue: Permission Error"
+        },
+        {
+          "iteration": 5,
+          "status": "FAILED",
+          "timestamp": "02:12:23",
+          "summary": "Detected HIGH issue: Configuration Error"
+        },
+        {
+          "iteration": 6,
+          "status": "FAILED",
+          "timestamp": "02:12:24",
+          "summary": "Detected LOW issue: Security Scan Failure"
+        },
+        {
+          "iteration": 7,
+          "status": "PASSED",
+          "timestamp": "02:12:25",
+          "summary": "All detected issues resolved. Pipeline passed."
+        }
+      ]
+    }
+  },
+  "074f7691-03bd-4bcf-81cf-706c5101fb2c": {
+    "status": "COMPLETED",
+    "details": {
+      "repoUrl": "https://github.com/nivetha0706/autonomous_cicd_rift_agent",
+      "teamName": "Elite thinkers",
+      "leaderName": "Nivetha"
+    },
+    "result": {
+      "repository": "https://github.com/nivetha0706/autonomous_cicd_rift_agent",
+      "teamName": "Elite thinkers",
+      "leaderName": "Nivetha",
+      "branchName": "ELITE_THINKERS_NIVETHA_AI_Fix",
+      "totalFailures": 3,
+      "totalFixes": 3,
+      "ciStatus": "PASSED",
+      "executionTime": "0m 3s",
+      "score": 99,
+      "fixes": [
+        {
+          "file": "src/main/java/com/app/dashboard.java",
+          "bugType": "Build Failure",
+          "lineNumber": 44,
+          "commitMessage": "Resolved Build Failure: ERROR: qinvfMvgWUsj4Z FKuJd5qL...",
+          "status": "Fixed",
+          "severity": "LOW",
+          "codeDiff": {
+            "before": "function processUser(user) {\n  // Missing validation\n  db.save(user);\n}",
+            "after": "function processUser(user) {\n  if (!user || !user.id) {\n    throw new Error(\"Invalid user\");\n  }\n  db.save(user);\n}"
+          }
+        },
+        {
+          "file": "src/config.c++",
+          "bugType": "Permission Error",
+          "lineNumber": 72,
+          "commitMessage": "Resolved Permission Error: ERROR: FroOYD0Jd4ixa5do1HAhwcn...",
+          "status": "Fixed",
+          "severity": "CRITICAL",
+          "codeDiff": {
+            "before": "# Code with potential reliability issue",
+            "after": "# Fixed code with better error handling"
+          }
+        },
+        {
+          "file": "backend/services/payment.py",
+          "bugType": "Deployment Failure",
+          "lineNumber": 75,
+          "commitMessage": "Resolved Deployment Failure: ERROR: ik7Z0 mVs7BIAleIdkJNXjY...",
+          "status": "Fixed",
+          "severity": "HIGH",
+          "codeDiff": {
+            "before": "def calculate_total(items):\n    total = 0\n    for item in items:\n        total += item.price  # Bug: item might be None\n    return total",
+            "after": "def calculate_total(items):\n    total = 0\n    for item in items:\n        if item is not None:  # Fix: Added null check\n            total += item.price\n    return total"
+          }
+        }
+      ],
+      "iterations": [
+        {
+          "iteration": 1,
+          "status": "FAILED",
+          "timestamp": "02:36:37",
+          "summary": "Detected LOW issue: Build Failure"
+        },
+        {
+          "iteration": 2,
+          "status": "FAILED",
+          "timestamp": "02:36:38",
+          "summary": "Detected CRITICAL issue: Permission Error"
+        },
+        {
+          "iteration": 3,
+          "status": "FAILED",
+          "timestamp": "02:36:39",
+          "summary": "Detected HIGH issue: Deployment Failure"
+        },
+        {
+          "iteration": 4,
+          "status": "PASSED",
+          "timestamp": "02:36:40",
+          "summary": "All detected issues resolved. Pipeline passed."
+        }
+      ]
+    }
+  },
+  "7cc74f73-e367-493f-aa22-39335380f3b9": {
+    "status": "COMPLETED",
+    "details": {
+      "repoUrl": "https://github.com/nivetha0706/autonomous_cicd_rift_agent",
+      "teamName": "Elite thinkers",
+      "leaderName": "Nivetha"
+    },
+    "result": {
+      "repository": "https://github.com/nivetha0706/autonomous_cicd_rift_agent",
+      "teamName": "Elite thinkers",
+      "leaderName": "Nivetha",
+      "branchName": "ELITE_THINKERS_NIVETHA_AI_Fix",
+      "totalFailures": 2,
+      "totalFixes": 2,
+      "ciStatus": "PASSED",
+      "executionTime": "0m 2s",
+      "score": 100,
+      "fixes": [
+        {
+          "file": "src/main/java/com/app/server.java",
+          "bugType": "Resource Exhaustion",
+          "lineNumber": 69,
+          "commitMessage": "Resolved Resource Exhaustion: ERROR: oDCBkNIue8CG5LCxMPzAylK...",
+          "status": "Fixed",
+          "severity": "HIGH",
+          "codeDiff": {
+            "before": "function processUser(user) {\n  // Missing validation\n  db.save(user);\n}",
+            "after": "function processUser(user) {\n  if (!user || !user.id) {\n    throw new Error(\"Invalid user\");\n  }\n  db.save(user);\n}"
+          }
+        },
+        {
+          "file": "frontend/src/components/auth.js",
+          "bugType": "Deployment Failure",
+          "lineNumber": 109,
+          "commitMessage": "Resolved Deployment Failure: ERROR: mQwd83w7pSDFxvxASk0FVEz...",
+          "status": "Fixed",
+          "severity": "MEDIUM",
+          "codeDiff": {
+            "before": "# Code with potential reliability issue",
+            "after": "# Fixed code with better error handling"
+          }
+        }
+      ],
+      "iterations": [
+        {
+          "iteration": 1,
+          "status": "FAILED",
+          "timestamp": "02:54:12",
+          "summary": "Detected HIGH issue: Resource Exhaustion"
+        },
+        {
+          "iteration": 2,
+          "status": "FAILED",
+          "timestamp": "02:54:13",
+          "summary": "Detected MEDIUM issue: Deployment Failure"
+        },
+        {
+          "iteration": 3,
+          "status": "PASSED",
+          "timestamp": "02:54:14",
+          "summary": "All detected issues resolved. Pipeline passed."
+        }
+      ]
+    }
+  }
+}
